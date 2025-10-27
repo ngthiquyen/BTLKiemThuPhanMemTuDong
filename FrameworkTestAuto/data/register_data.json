@@ -1,0 +1,107 @@
+[
+  {
+    "fullname": "",
+    "email": "tuyetmai99@gmail.com",
+    "password": "tuyetmai99",
+    "phone": "0981485287",
+    "expected": "Bạn chưa nhập Tên đầy đủ"
+  },
+  {
+    "fullname": "Đinh Thị Tuyết Mai",
+    "email": "",
+    "password": "tuyetmai99",
+    "phone": "0981485287",
+    "expected": "Bạn chưa nhập Email"
+  },
+  {
+    "fullname": "Đinh Thị Tuyết Mai",
+    "email": "tuyetmai99@gmail.com",
+    "password": "",
+    "phone": "0981485287",
+    "expected": "Bạn chưa nhập Mật khẩu"
+  },
+  {
+    "fullname": "Đinh Thị Tuyết Mai",
+    "email": "tuyetmai99@gmail.com",
+    "password": "tuyetmai99",
+    "phone": "",
+    "expected": "Bạn chưa nhập số điện thoại"
+  },
+  {
+    "fullname": "1",
+    "email": "tuyetmai99@gmail.com",
+    "password": "tuyetmai99",
+    "phone": "0981485287",
+    "expected": "Họ và tên không hợp lệ"
+  },
+  {
+    "fullname": "Tuyết Mai @",
+    "email": "tuyetmai99@gmail.com",
+    "password": "tuyetmai99",
+    "phone": "0981485287",
+    "expected": "Họ và tên không hợp lệ"
+  },
+  {
+    "fullname": "Đinh Thị Tuyết Mai",
+    "email": "tuyetmai99gmail.com",
+    "password": "tuyetmai99",
+    "phone": "0981485287",
+    "expected": "Địa chỉ email không hợp lệ"
+  },
+  {
+    "fullname": "Đinh Thị Tuyết Mai",
+    "email": "tuyetmai99@.com",
+    "password": "tuyetmai99",
+    "phone": "0981485287",
+    "expected": "is not a valid hostname for the email address"
+  },
+  {
+    "fullname": "Đinh Thị Tuyết Mai",
+    "email": "tuyetmai99@gmail",
+    "password": "tuyetmai99",
+    "phone": "0981485287",
+    "expected": "is not a valid hostname for the email address"
+  },
+  {
+    "fullname": "Đinh Thị Tuyết Mai",
+    "email": "@gmail.com",
+    "password": "tuyetmai99",
+    "phone": "0981485287",
+    "expected": "Địa chỉ email không hợp lệ"
+  },
+  {
+    "fullname": "Đinh Thị Tuyết Mai",
+    "email": "tuyetmai99@gmail.com",
+    "password": "tuyetmai99",
+    "phone": "09814852",
+    "expected": "Số điện thoại không hợp lệ"
+  },
+  {
+    "fullname": "Đinh Thị Tuyết Mai",
+    "email": "tuyetmai99@gmail.com",
+    "password": "tuyetmai99",
+    "phone": "098148528778",
+    "expected": "Số điện thoại không hợp lệ"
+  },
+  {
+    "fullname": "Đinh Thị Tuyết Mai",
+    "email": "tuyetmai99@gmail.com",
+    "password": "tuyetmai99",
+    "phone": "09814852a",
+    "expected": "Số điện thoại không hợp lệ"
+  },
+  {
+    "fullname": "Đinh Thị Tuyết Mai",
+    "email": "tuyetmai99@gmail.com",
+    "password": "tuyetmai99",
+    "phone": "098148528@",
+    "expected": "Số điện thoại không hợp lệ"
+  },
+  {
+    "fullname": "Đinh Thị Tuyết Mai",
+    "email": "tuyetmai99@gmail.com",
+    "password": "tuyet",
+    "phone": "0981485287",
+    "expected": "Mật khẩu phải có từ 6 kí tự trở lên"
+  }
+]

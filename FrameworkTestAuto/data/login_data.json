@@ -1,0 +1,47 @@
+[
+  {
+    "email": "",
+    "password": "",
+    "expected": "Bạn chưa nhập email"
+  },
+  {
+    "email": "tuyetmai99@gmail.com",
+    "password": "",
+    "expected": "Bạn chưa nhập Mật khẩu"
+  },
+  {
+    "email": "",
+    "password": "tuyetmai99",
+    "expected": "Bạn chưa nhập email"
+  },
+  {
+    "email": "tuyetmai99@gmail.com",
+    "password": "tuyetmai",
+    "expected": "Tên đăng nhập hoặc mật khẩu không chính xác"
+  },
+  {
+    "email": "tuyetmai@gmail.com",
+    "password": "tuyetmai99",
+    "expected": "Tên đăng nhập hoặc mật khẩu không chính xác"
+  },
+  {
+    "email": "tuyetmai99gmail.com",
+    "password": "tuyetmai99",
+    "expected": "Tên đăng nhập hoặc mật khẩu không chính xác"
+  },
+  {
+    "email": "tuyetmai99@.com",
+    "password": "tuyetmai99",
+    "expected": "Tên đăng nhập hoặc mật khẩu không chính xác"
+  },
+  {
+    "email": "tuyetmai@gmail",
+    "password": "tuyetmai99",
+    "expected": "Tên đăng nhập hoặc mật khẩu không chính xác"
+  },
+  {
+    "email": "tuyetmai99@gmail.com",
+    "password": "tuyetmai99",
+    "expected": "Họ tên: Đinh Thị Tuyết Mai"
+  }
+]

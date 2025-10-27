@@ -1,0 +1,16 @@
+fullname,email,password,phone,expected
+,tuyetmai99@gmail.com,tuyetmai99,0981485287,Bạn chưa nhập Tên đầy đủ
+Đinh Thị Tuyết Mai,,tuyetmai99,0981485287,Bạn chưa nhập Email
+Đinh Thị Tuyết Mai,tuyetmai99@gmail.com,,0981485287,Bạn chưa nhập Mật khẩu
+Đinh Thị Tuyết Mai,tuyetmai99@gmail.com,tuyetmai99,,Bạn chưa nhập số điện thoại
+1,tuyetmai99@gmail.com,tuyetmai99,0981485287,Họ và tên không hợp lệ
+Tuyết Mai @,tuyetmai99@gmail.com,tuyetmai99,0981485287,Họ và tên không hợp lệ
+Đinh Thị Tuyết Mai,tuyetmai99gmail.com,tuyetmai99,0981485287,Địa chỉ email không hợp lệ
+Đinh Thị Tuyết Mai,tuyetmai99@.com,tuyetmai99,0981485287,is not a valid hostname for the email address
+Đinh Thị Tuyết Mai,tuyetmai99@gmail,tuyetmai99,0981485287,is not a valid hostname for the email address
+Đinh Thị Tuyết Mai,@gmail.com,tuyetmai99,0981485287,Địa chỉ email không hợp lệ
+Đinh Thị Tuyết Mai,tuyetmai99@gmail.com,tuyetmai99,09814852,Số điện thoại không hợp lệ
+Đinh Thị Tuyết Mai,tuyetmai99@gmail.com,tuyetmai99,098148528778,Số điện thoại không hợp lệ
+Đinh Thị Tuyết Mai,tuyetmai99@gmail.com,tuyetmai99,098148528a,Số điện thoại không hợp lệ
+Đinh Thị Tuyết Mai,tuyetmai99@gmail.com,tuyetmai99,098148528@,Số điện thoại không hợp lệ
+Đinh Thị Tuyết Mai,tuyetmai99@gmail.com,tuyet,0981485287,Mật khẩu phải có từ 6 kí tự trở lên

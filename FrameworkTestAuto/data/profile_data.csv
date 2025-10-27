@@ -1,0 +1,9 @@
+email,password,Họ và tên,Số điện thoại,Tỉnh,Huyện,Địa chỉ,Kết quả mong muốn
+tuyetmai99@gmail.com,tuyetmai99,Lý Thị Tuyết Mai,0392222a,Hưng Yên,Huyện Khoái Châu,Lãnh Điển,Số điện thoại sai
+tuyetmai99@gmail.com,tuyetmai99,Lý Thị Tuyết Mai,,Hưng Yên,Huyện Khoái Châu,Lãnh Điển,Số điện thoại không được bỏ trống
+tuyetmai99@gmail.com,tuyetmai99,Lý Thị Tuyết Mai,0932221278912,Hưng Yên,Huyện Khoái Châu,Lãnh Điển,Số điện thoại sai
+tuyetmai99@gmail.com,tuyetmai99,,0932221278912,Hưng Yên,Huyện Khoái Châu,Lãnh Điển,Họ và tên không được bỏ trống
+tuyetmai99@gmail.com,tuyetmai99,Lý Thị Tuyết Mai @,0932221278912,Hưng Yên,Huyện Khoái Châu,Lãnh Điển,Họ tên: Lý Thị Tuyết Mai @
+tuyetmai99@gmail.com,tuyetmai99,1,0932221278912,Hưng Yên,Huyện Khoái Châu,Lãnh Điển,Họ tên: 1
+tuyetmai99@gmail.com,tuyetmai99,Lý Thị Tuyết Mai,0932221278912,,Huyện Khoái Châu,Lãnh Điển,Chưa chọn Tỉnh
+tuyetmai99@gmail.com,tuyetmai99,Hoàng Văn Minh,0983188673,Bình Dương,Thành phố Thủ Dầu Một,Lãnh Điển,Họ tên: Hoàng Văn Minh
